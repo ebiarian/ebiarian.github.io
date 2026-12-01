@@ -296,6 +296,7 @@
   <nav class="tabs" id="tabs">
     <button class="tab-btn active" data-tab="overview">Overview</button>
     <button class="tab-btn" data-tab="ai">AI</button>
+    <button class="tab-btn" data-tab="governance">AI Governance</button>
     <button class="tab-btn" data-tab="agent">AI Agent</button>
     <button class="tab-btn" data-tab="sociology">Sociology</button>
     <button class="tab-btn" data-tab="projects">Projects</button>
@@ -309,29 +310,43 @@
 
       <div class="card">
         <div class="card-eyebrow">AI</div>
-        <a class="card-title" href="https://dev.to/ebrahim_arian_37097b72c7e/when-the-picture-doesnt-match-the-label-part-2-feature-based-detection-with-ocr-and-vqa-15n7" target="_blank" rel="noopener">
-          When the Picture Doesn't Match the Label — Part 2: Feature-Based Detection with OCR and VQA
+        <a class="card-title" href="https://medium.com/@arian.ebrahim/who-do-sonnet-5-5-and-opus-5-5-picture-behind-bars-in-chicagod-4d759db197d0" target="_blank" rel="noopener">
+          Who Do Sonnet 5.5 and Opus 5.5 Picture Behind Bars in Chicago?
         </a>
         <p class="card-summary">
-          Second part of a two-part series on catching mismatches between product photos and their descriptions in e-commerce listings. Part 1 used CLIP and BLIP as a similarity baseline — this piece adds OCR and visual question answering to catch the mismatches that baseline missed, like wrong colors, sizes, or counts stated in the text.
+          Ten years after word2vec paired "woman" with "homemaker" and ProPublica flagged the COMPAS risk tool, do today's models still carry the same patterns? Simple story prompts, run dozens of times on Claude Sonnet 5.5 and Opus 5.5, show one model tying a released convict to a Black family every time, and the other avoiding that link while landing on other stereotypes and still making the nurse a woman in almost every story.
         </p>
         <div class="card-footer">
-          <a class="read-link" href="https://dev.to/ebrahim_arian_37097b72c7e/when-the-picture-doesnt-match-the-label-part-2-feature-based-detection-with-ocr-and-vqa-15n7" target="_blank" rel="noopener">Read</a>
+          <a class="read-link" href="https://medium.com/@arian.ebrahim/who-do-sonnet-5-5-and-opus-5-5-picture-behind-bars-in-chicagod-4d759db197d0" target="_blank" rel="noopener">Read</a>
           <a class="view-all" href="#" data-tab-target="ai">All AI articles</a>
         </div>
       </div>
 
       <div class="card">
-        <div class="card-eyebrow">AI Agent</div>
-        <a class="card-title" href="https://dev.to/ebrahim_arian_37097b72c7e/building-a-ride-share-zone-balancing-agent-with-langgraph-part-5-coordinating-two-zones-at-once-2c17" target="_blank" rel="noopener">
-          Building a Ride-Share Zone-Balancing Agent with LangGraph — Part 5: Coordinating Two Zones at Once
+        <div class="card-eyebrow">AI Governance</div>
+        <a class="card-title" href="https://medium.com/@arian.ebrahim/1984-or-brave-new-world-or-something-more-nefarious-4abe7cc6d276" target="_blank" rel="noopener">
+          1984 or Brave New World, or Something More Nefarious?
         </a>
         <p class="card-summary">
-          The closing part of a five-part series building a LangGraph agent that rebalances ride-share drivers across zones. This piece extends the agent from managing a single zone to coordinating two zones at once, building on the memory and human-in-the-loop safeguards added earlier in the series.
+          Assuming we survive the extinction-level risks, what does the world look like once AI and synthetic biology can watch and shape an entire population? This essay goes back to Orwell and Huxley and argues neither answer holds up: surveillance alone isn't stable, and putting an AI in the World Controller's seat leaves the harder question open of who defines "stability" and who counts as a threat to it.
         </p>
         <div class="card-footer">
-          <a class="read-link" href="https://dev.to/ebrahim_arian_37097b72c7e/building-a-ride-share-zone-balancing-agent-with-langgraph-part-5-coordinating-two-zones-at-once-2c17" target="_blank" rel="noopener">Read</a>
-          <a class="view-all" href="#" data-tab-target="agent">All 5 parts</a>
+          <a class="read-link" href="https://medium.com/@arian.ebrahim/1984-or-brave-new-world-or-something-more-nefarious-4abe7cc6d276" target="_blank" rel="noopener">Read</a>
+          <a class="view-all" href="#" data-tab-target="governance">All AI Governance articles</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-eyebrow">AI Agent</div>
+        <a class="card-title" href="https://dev.to/ebrahim_arian_37097b72c7e/building-a-marketplace-listing-integrity-agent-with-langgraph-23j4" target="_blank" rel="noopener">
+          Building a Marketplace Listing Integrity Agent with LangGraph
+        </a>
+        <p class="card-summary">
+          A LangGraph agent that checks marketplace listings for label mismatches — but instead of running the same fixed checks on every product, it first retrieves the right verification policy for a listing's category, then reasons about what actually needs checking. Picks up directly from a gap named in the earlier image-description alignment project: different categories need different checks, not one fixed pipeline applied to everything.
+        </p>
+        <div class="card-footer">
+          <a class="read-link" href="https://dev.to/ebrahim_arian_37097b72c7e/building-a-marketplace-listing-integrity-agent-with-langgraph-23j4" target="_blank" rel="noopener">Read</a>
+          <a class="view-all" href="#" data-tab-target="agent">All AI Agent articles</a>
         </div>
       </div>
 
@@ -371,6 +386,22 @@
       <div class="panel-heading">AI</div>
 
       <div class="list-item">
+        <div class="list-date">Nov 2026</div>
+        <a class="list-title" href="https://medium.com/@arian.ebrahim/who-do-sonnet-5-5-and-opus-5-5-picture-behind-bars-in-chicagod-4d759db197d0" target="_blank" rel="noopener">
+          Who Do Sonnet 5.5 and Opus 5.5 Picture Behind Bars in Chicago?
+        </a>
+        <p class="list-desc">A small experiment with story prompts that never mention race or gender, run dozens of times on two current models, to see whether the biases found in 2016 still show up in 2026.</p>
+      </div>
+
+      <div class="list-item">
+        <div class="list-date">Sep 2026</div>
+        <a class="list-title" href="https://medium.com/@arian.ebrahim/1984-or-brave-new-world-or-something-more-nefarious-4abe7cc6d276" target="_blank" rel="noopener">
+          1984 or Brave New World, or Something More Nefarious?
+        </a>
+        <p class="list-desc">What a Brave New World actually looks like in the age of AI and synthetic biology, and why neither Orwell's nor Huxley's version holds up.</p>
+      </div>
+
+      <div class="list-item">
         <div class="list-date">Jul 2026</div>
         <a class="list-title" href="https://dev.to/ebrahim_arian_37097b72c7e/when-the-picture-doesnt-match-the-label-part-2-feature-based-detection-with-ocr-and-vqa-15n7" target="_blank" rel="noopener">
           When the Picture Doesn't Match the Label — Part 2: Feature-Based Detection with OCR and VQA
@@ -395,10 +426,40 @@
       </div>
     </section>
 
+    <!-- AI Governance -->
+    <section class="panel" data-panel="governance">
+      <a class="back-link" href="#" data-tab-target="overview">Overview</a>
+      <div class="panel-heading">AI Governance</div>
+
+      <div class="list-item">
+        <div class="list-date">Nov 2026</div>
+        <a class="list-title" href="https://medium.com/@arian.ebrahim/who-do-sonnet-5-5-and-opus-5-5-picture-behind-bars-in-chicagod-4d759db197d0" target="_blank" rel="noopener">
+          Who Do Sonnet 5.5 and Opus 5.5 Picture Behind Bars in Chicago?
+        </a>
+        <p class="list-desc">Simple story prompts show how two of today's top AI models handle race, gender, and class, ten years after word2vec and the COMPAS report first made the problem visible.</p>
+      </div>
+
+      <div class="list-item">
+        <div class="list-date">Sep 2026</div>
+        <a class="list-title" href="https://medium.com/@arian.ebrahim/1984-or-brave-new-world-or-something-more-nefarious-4abe7cc6d276" target="_blank" rel="noopener">
+          1984 or Brave New World, or Something More Nefarious?
+        </a>
+        <p class="list-desc">How power gets distributed once AI and synthetic biology can watch and shape an entire population, and who decides what "stability" means when an AI holds the World Controller's seat.</p>
+      </div>
+    </section>
+
     <!-- AI Agent -->
     <section class="panel" data-panel="agent">
       <a class="back-link" href="#" data-tab-target="overview">Overview</a>
       <div class="panel-heading">AI Agent</div>
+
+      <div class="list-item">
+        <div class="list-date">Sep 2026</div>
+        <a class="list-title" href="https://dev.to/ebrahim_arian_37097b72c7e/building-a-marketplace-listing-integrity-agent-with-langgraph-23j4" target="_blank" rel="noopener">
+          Building a Marketplace Listing Integrity Agent with LangGraph
+        </a>
+        <p class="list-desc">A category-aware LangGraph agent for listing verification — it retrieves the right verification policy for a product's category, then reasons about what to check, instead of running one fixed set of checks on every listing.</p>
+      </div>
 
       <div class="list-item">
         <div class="list-date">Aug 2026</div>
